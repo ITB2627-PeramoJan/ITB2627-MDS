@@ -1,0 +1,3 @@
+from logging import config
+git config --global user.name "ITB2627-PeramoJan"
+git config --global user.email "jan.peramo.7ea@itb.cat"
